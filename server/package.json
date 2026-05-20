@@ -1,0 +1,33 @@
+{
+  "name": "pg-server",
+  "version": "1.0.0",
+  "description": "pg-server",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server",
+    "test": "nodemon --require dotenv/config --watch . ./server.js",
+    "start": "cross-env NODE_ENV=production node server.js",
+    "start:pm2": "cross-env NODE_ENV=production pm2 start server.js -o \"/dev/null\" -e \"/dev/null\" --name cmit-server"
+  },
+  "author": "AB",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "connect-pg-simple": "^10.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-locale": "^2.0.2",
+    "express-session": "^1.19.0",
+    "helmet": "^8.1.0",
+    "hpp": "^0.2.3",
+    "morgan": "^1.10.1",
+    "password": "^0.1.1",
+    "pg": "^8.21.0",
+    "pg-format": "^1.0.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

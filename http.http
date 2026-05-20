@@ -1,0 +1,15 @@
+@host = http://localhost:5000
+
+@contentType = application/json
+
+###
+GET {{host}}/api/v1/table/loadSchemaTableList
+Content-Type: {{contentType}}
+
+###
+POST  {{host}}/api/v1/table/loadSchemaTableColumnList
+Content-Type: {{contentType}}
+
+{
+  "tableName": ""
+}
